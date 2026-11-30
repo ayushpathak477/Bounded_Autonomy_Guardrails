@@ -1,0 +1,26 @@
+{
+  "pullRequest": {
+    "owner": "torvalds",
+    "repo": "linux",
+    "number": 1
+  },
+  "fileReviews": [],
+  "summary": {
+    "totalFiles": 0,
+    "overallScore": 0,
+    "criticalIssues": 0,
+    "highPriorityTests": 0,
+    "refactoringOpportunities": 0
+  },
+  "recommendations": [],
+  "metadata": {
+    "analyzedAt": "2026-11-30T04:11:17.150Z",
+    "duration": 45670,
+    "agentVersions": {
+      "orchestrator": "v1.0",
+      "code-quality-analyzer": "v1.0",
+      "test-coverage-analyzer": "v1.0",
+      "refactoring-suggester": "v1.0"
+    }
+  }
+}
