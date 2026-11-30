@@ -1,0 +1,13 @@
+py3.10-exercises/
+node_modules/
+dist/
+.env
+*.log
+logs/
+.DS_Store
+.vscode/
+.idea/
+coverage/
+*.tsbuildinfo
+.temp/
+reports/
