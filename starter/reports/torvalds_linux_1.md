@@ -12,7 +12,8 @@
 
 ## Top Recommendations
 
-No recommendations at this time.
+1. **CRITICAL: PR Availability** Pull request #1 does not exist in the torvalds/linux repository. The Linux kernel project uses a different development workflow based on mailing lists and Git patches rather than GitHub pull requests. The torvalds/linux repository on GitHub is a mirror and does not typically have pull requests.
+   - Files: 
 
 ## File Details
 
@@ -20,4 +21,4 @@ No recommendations at this time.
 
 ---
 
-*Generated at 2026-11-30T04:11:17.150Z | Duration: 45670ms*
+*Generated at 2026-11-30T08:29:21.103Z | Duration: 19633ms*

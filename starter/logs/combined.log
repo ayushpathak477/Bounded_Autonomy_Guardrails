@@ -2,3 +2,24 @@
 {"error":"Orchestrator did not complete successfully","level":"error","message":"PR review failed","owner":"octocat","prNumber":1,"repo":"Hello-World","service":"code-review-system","timestamp":"2026-11-30 04:00:35"}
 {"level":"info","message":"Starting PR review: torvalds/linux#1","service":"code-review-system","timestamp":"2026-11-30 04:10:31"}
 {"duration":45670,"level":"info","message":"PR review completed","owner":"torvalds","prNumber":1,"repo":"linux","score":0,"service":"code-review-system","timestamp":"2026-11-30 04:11:17"}
+{"level":"info","message":"Starting PR review: octocat/Hello-World#1","service":"code-review-system","timestamp":"2026-11-30 08:18:55"}
+{"duration":30858,"level":"info","message":"PR review completed","owner":"octocat","prNumber":1,"repo":"Hello-World","score":0,"service":"code-review-system","timestamp":"2026-11-30 08:19:25"}
+{"level":"info","message":"Starting PR review: octocat/Hello-World#1","service":"code-review-system","timestamp":"2026-11-30 08:23:43"}
+{"level":"debug","message":"Invoking orchestrator query","service":"code-review-system","timestamp":"2026-11-30 08:23:43"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:51"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:51"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:52"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:53"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:54"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:56"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:23:56"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:24:00"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:24:04"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:24:05"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:24:07"}
+{"level":"debug","message":"Orchestrator response received","service":"code-review-system","timestamp":"2026-11-30 08:24:09"}
+{"duration":27140,"level":"info","message":"PR review completed","owner":"octocat","prNumber":1,"repo":"Hello-World","score":0,"service":"code-review-system","timestamp":"2026-11-30 08:24:10"}
+{"level":"info","message":"Starting PR review: octocat/Hello-World#1","service":"code-review-system","timestamp":"2026-11-30 08:25:57"}
+{"duration":126345,"level":"info","message":"PR review completed","owner":"octocat","prNumber":1,"repo":"Hello-World","score":32,"service":"code-review-system","timestamp":"2026-11-30 08:28:03"}
+{"level":"info","message":"Starting PR review: torvalds/linux#1","service":"code-review-system","timestamp":"2026-11-30 08:29:01"}
+{"duration":19633,"level":"info","message":"PR review completed","owner":"torvalds","prNumber":1,"repo":"linux","score":0,"service":"code-review-system","timestamp":"2026-11-30 08:29:21"}

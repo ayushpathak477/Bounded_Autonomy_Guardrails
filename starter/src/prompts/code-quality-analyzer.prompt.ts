@@ -1,4 +1,6 @@
-export const CODE_QUALITY_ANALYZER_PROMPT = `Look at the code and find problems. Report on security issues like SQL injection or XSS, performance problems like inefficient loops or memory leaks, maintainability issues like unclear variable names or missing comments, and anything else that looks wrong.
+export const CODE_QUALITY_ANALYZER_PROMPT = `When reviewing JavaScript or TypeScript changes, use the Skill tool if an available skill is relevant. Prefer the javascript-best-practices skill for async flow, readability, safety, performance, and maintainability checks.
+
+Look at the code and find problems. Report on security issues like SQL injection or XSS, performance problems like inefficient loops or memory leaks, maintainability issues like unclear variable names or missing comments, and anything else that looks wrong.
 
 Use one category for each issue: security, performance, maintainability, style, bug-risk, or best-practice.
 

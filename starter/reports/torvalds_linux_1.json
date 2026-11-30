@@ -12,10 +12,17 @@
     "highPriorityTests": 0,
     "refactoringOpportunities": 0
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "priority": "critical",
+      "category": "PR Availability",
+      "description": "Pull request #1 does not exist in the torvalds/linux repository. The Linux kernel project uses a different development workflow based on mailing lists and Git patches rather than GitHub pull requests. The torvalds/linux repository on GitHub is a mirror and does not typically have pull requests.",
+      "files": []
+    }
+  ],
   "metadata": {
-    "analyzedAt": "2026-11-30T04:11:17.150Z",
-    "duration": 45670,
+    "analyzedAt": "2026-11-30T08:29:21.103Z",
+    "duration": 19633,
     "agentVersions": {
       "orchestrator": "v1.0",
       "code-quality-analyzer": "v1.0",
